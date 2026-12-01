@@ -15,7 +15,7 @@ Korea tourism and culture app for visitors, in English, Japanese and Korean.
 - 팀 확인용 주소입니다. 팀 밖으로 공유하지 말아 주세요.
 - 시험용 프로토타입입니다. 커뮤니티 이용자·게시물·수치는 데모입니다.
 - 영업시간·요금·예약 가능 여부는 각 시설에서 확인하세요.
-- 예약 링크는 각 사이트의 검색 결과를 여는 링크이며, 제휴나 수수료 계약이 없습니다.
+- 예약 링크는 각 사이트의 검색 결과를 엽니다.
 - 계획·스탬프·사진은 사용하는 기기에만 저장됩니다.
 - 이 저장소에는 빌드된 결과물만 있습니다.
 - 사진·지도·글꼴 출처: [credits](https://iveqw1.github.io/korea-local-trip-web/credits.html)
