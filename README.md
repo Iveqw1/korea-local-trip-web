@@ -1,7 +1,8 @@
 # Korea Local Trip (prototype)
 
-Korea tourism and culture app for visitors, in English and Japanese.
+Korea tourism and culture app for visitors, in English, Japanese and Korean.
 外国人旅行者向けの韓国観光・文化アプリ(試作版)です。
+한국어·영어·일본어를 지원하는 한국 여행·문화 앱 시험판입니다.
 
 - Web / 웹: https://iveqw1.github.io/korea-local-trip-web/
 
