@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-01",
+ "checkedOn": "2026-12-03",
  "trends": [
   {
    "id": "under-arrest",
@@ -73,43 +73,6 @@
     "id": "hoVJeMcSeto",
     "channel": "권루트 로블록스",
     "vertical": true
-   }
-  },
-  {
-   "id": "forever",
-   "category": "language",
-   "color": "#dce8ce",
-   "motif": "wave",
-   "title": {
-    "en": "“Why does this feel like it will last forever?”",
-    "ja": "「この瞬間が永遠に続きそう」",
-    "ko": "「나 왜 이 순간이 영원할 것 같지?」"
-   },
-   "subtitle": {
-    "en": "나 왜 이 순간이 영원할 것 같지?",
-    "ja": "나 왜 이 순간이 영원할 것 같지?",
-    "ko": "나 왜 이 순간이 영원할 것 같지?"
-   },
-   "body": {
-    "en": "A line from the 2022 drama “Twenty-Five Twenty-One”, answered with “영원할 건가 보다” (I guess it will). Clips pair it with a song by Reedoor. In Korea it is often used jokingly for moments that refuse to end.",
-    "ja": "2022年のドラマ「二十五、二十一」のセリフで、返事は「영원할 건가 보다」(そうみたいだね)。リドアの曲と合わせて使われます。韓国では「なかなか終わらない瞬間」に冗談で使うことが多いそうです。",
-    "ko": "2022년 드라마 「스물다섯 스물하나」의 대사로, “영원할 건가 보다”라고 받아요. 리도어의 노래와 함께 쓰이고, 끝날 줄 모르는 순간에 장난스럽게 많이 써요."
-   },
-   "tryIt": {
-    "en": "Film a queue that never moves, or a sunset you want to keep, and add the line.",
-    "ja": "全然進まない行列や、残しておきたい夕日を撮って、このセリフを添えてみましょう。",
-    "ko": "줄지 않는 대기 줄이나 붙잡고 싶은 노을을 찍고 대사를 얹어 보세요."
-   },
-   "search": "영원할 건가 보다 밈",
-   "source": {
-    "name": "HSAD (Korean)",
-    "date": "2026-11-06",
-    "url": "https://blog.hsad.co.kr/3798"
-   },
-   "video": {
-    "id": "JML9ieo1R2s",
-    "channel": "TVING",
-    "vertical": false
    }
   },
   {
@@ -189,104 +152,131 @@
    }
   },
   {
-   "id": "winter-picks",
-   "category": "fashion",
-   "color": "#d7e5f5",
-   "motif": "mountain",
-   "title": {
-    "en": "What Korea is wearing this winter",
-    "ja": "この冬、韓国で人気の服",
-    "ko": "올겨울 많이 입는 것"
-   },
-   "subtitle": {
-    "en": "Boots, puffers, white fur",
-    "ja": "ブーツ・ダウン・白ファー",
-    "ko": "부츠·패딩·흰 퍼"
-   },
-   "body": {
-    "en": "A late-November shopping feature based on sales at the Musinsa fashion platform points to UGG boots, puffer jackets, white faux fur and sweatpants.",
-    "ja": "ファッション通販Musinsaの販売をもとにした11月下旬の記事では、UGGのブーツ、ダウン、白いフェイクファー、スウェットパンツが挙げられています。",
-    "ko": "무신사 판매를 바탕으로 한 11월 말 쇼핑 기사는 어그 부츠, 패딩, 흰 인조 퍼, 스웨트팬츠를 꼽았어요."
-   },
-   "tryIt": {
-    "en": "Evenings get cold, so bring a warm layer even if you only want to window-shop.",
-    "ja": "夜は冷えるので、街歩きだけでも暖かい一枚を持っていきましょう。",
-    "ko": "저녁에는 추우니 구경만 해도 따뜻한 겉옷을 챙기세요."
-   },
-   "search": "2026 겨울 코디",
-   "source": {
-    "name": "Harper’s BAZAAR Korea (Korean)",
-    "date": "2026-11-25",
-    "url": "https://www.harpersbazaar.co.kr/article/1913587"
-   }
-  },
-  {
-   "id": "game-day",
+   "id": "garden",
    "category": "culture",
-   "color": "#f1e6bd",
-   "motif": "chestnut",
+   "motif": "wave",
+   "color": "#dce8ce",
    "title": {
-    "en": "A season of going to the game",
-    "ja": "スタジアム観戦の季節",
-    "ko": "직관의 계절"
+    "en": "A winter garden in Seoul",
+    "ja": "ソウルの冬の植物園",
+    "ko": "서울식물원 겨울 나들이"
    },
    "subtitle": {
-    "en": "직관 · watching in person",
-    "ja": "직관・現地観戦",
-    "ko": "직관 · 현장 관람"
+    "en": "Dec 3–13 · Seoul Botanic Park",
+    "ja": "12月3～13日・ソウル植物園",
+    "ko": "12월 3~13일 · 서울식물원"
    },
    "body": {
-    "en": "Watching sport in person is having a moment. Baseball drew crowds into November, and the basketball season that opened in October got a lift from an Asian Games gold. Fans share match-day photos and stadium food.",
-    "ja": "スポーツの現地観戦が盛り上がっています。野球は11月まで観客を集め、10月に開幕したバスケットボールはアジア大会の金メダルで注目度がアップ。観戦写真やスタジアムグルメの投稿も人気です。",
-    "ko": "경기장에서 직접 보는 스포츠가 인기예요. 야구는 11월까지 관중을 모았고, 10월에 개막한 농구는 아시안게임 금메달 덕을 봤어요. 팬들은 경기 날 사진과 경기장 음식을 공유해요."
+    "en": "Explore the winter festival at the Plant Culture Center.",
+    "ja": "植物文化センターで冬のフェスティバルを楽しめます。",
+    "ko": "서울식물원 식물문화센터에서 겨울축제 ‘헤세의 정원: 봄을 그리며’가 열려요."
    },
    "tryIt": {
-    "en": "Check the team’s official ticket page for dates and seats.",
-    "ja": "日程と座席はチームの公式チケットページで確認を。",
-    "ko": "일정과 좌석은 구단 공식 예매 페이지에서 확인하세요."
+    "en": "Search 서울식물원 식물문화센터 on your map.",
+    "ja": "地図で「서울식물원 식물문화센터」を検索。",
+    "ko": "지도에서 ‘서울식물원 식물문화센터’를 찾아보세요."
    },
-   "search": "프로농구 직관 브이로그",
+   "search": "서울식물원 헤세의 정원",
    "source": {
-    "name": "HSAD (Korean)",
-    "date": "2026-11-06",
-    "url": "https://blog.hsad.co.kr/3798"
+    "name": "서울시 펀서울",
+    "date": "2026-12-03",
+    "url": "https://festival.seoul.go.kr/festival/main/festivalMain.do"
    }
   },
   {
-   "id": "neon",
-   "category": "reels",
-   "color": "#e6dcf5",
-   "motif": "plane",
+   "id": "lanterns",
+   "category": "culture",
+   "motif": "tower",
+   "color": "#f5ddca",
    "title": {
-    "en": "A2O LITE’s “NEON” pair moves",
-    "ja": "A2O LITE「NEON」のペアダンス",
-    "ko": "A2O LITE 「NEON」 페어 안무"
+    "en": "Lantern walk along Cheonggyecheon",
+    "ja": "清渓川のランタン散歩",
+    "ko": "청계천 등불 산책"
    },
    "subtitle": {
-    "en": "Rookie group watch",
-    "ja": "注目の新人グループ",
-    "ko": "신인 그룹 주목"
+    "en": "Opens Dec 11 · Seoul",
+    "ja": "12月11日開幕・ソウル",
+    "ko": "12월 11일 개막 예정 · 서울"
    },
    "body": {
-    "en": "The opening pair choreography of new girl group A2O LITE’s “NEON” turned into a follow-along challenge, with AI-made versions circulating too.",
-    "ja": "新人ガールグループA2O LITEの「NEON」冒頭のペアダンスがチャレンジに。AIで作った映像も出回っています。",
-    "ko": "신인 걸그룹 A2O LITE 「NEON」 도입부의 2인 안무가 따라 하기 챌린지가 됐고, AI로 만든 버전도 돌고 있어요."
+    "en": "Lantern installations line the stream from Cheonggye Plaza to Samilgyo through Jan 31.",
+    "ja": "1月31日まで清渓広場から三一橋まで光の作品が並びます。",
+    "ko": "12월 11일부터 1월 31일까지 청계광장~삼일교 구간에 빛 조형물이 들어서요."
    },
    "tryIt": {
-    "en": "Stand side by side with a friend and copy the interlocking moves from the intro.",
-    "ja": "友だちと並んで、イントロの息を合わせる振り付けをまねしてみましょう。",
-    "ko": "친구와 나란히 서서 도입부의 맞물리는 동작을 따라 해 보세요."
+    "en": "Start at Cheonggye Plaza after dark.",
+    "ja": "暗くなったら清渓広場から歩いてみて。",
+    "ko": "개막 후 저녁에 청계광장에서 출발해 보세요."
    },
-   "search": "A2O LITE NEON 챌린지",
+   "search": "서울빛초롱축제",
    "source": {
-    "name": "HSAD (Korean)",
-    "date": "2026-11-06",
-    "url": "https://blog.hsad.co.kr/3798"
+    "name": "서울시 펀서울",
+    "date": "2026-12-03",
+    "url": "https://festival.seoul.go.kr/festival/seasonal/list.do"
+   }
+  },
+  {
+   "id": "gg",
+   "category": "language",
+   "motif": "wave",
+   "color": "#eeddec",
+   "title": {
+    "en": "줴줴이야 · GG!",
+    "ja": "줴줴이야・もうGG！",
+    "ko": "줴줴이야 (줴줴야)"
    },
-   "video": {
-    "id": "93j1fDGi_-8",
-    "channel": "M2",
-    "vertical": false
+   "subtitle": {
+    "en": "When the game is all but over",
+    "ja": "勝負が決まったとき",
+    "ko": "이 판은 끝났다 싶을 때"
+   },
+   "body": {
+    "en": "A playful way to stretch out GG in Korean gaming slang.",
+    "ja": "ゲームで使う「GG」をおどけて引き延ばした言い方。",
+    "ko": "게임에서 GG(지지)를 장난스럽게 늘여 부르는 말이에요."
+   },
+   "tryIt": {
+    "en": "Missed your last shot? Try “아, 줴줴이야!” with a friend.",
+    "ja": "最後のシュートを外したら、友だちに「아, 줴줴이야!」。",
+    "ko": "친구랑 게임하다 마지막 슛을 놓쳤을 때, “아, 줴줴이야!”"
+   },
+   "search": "줴줴이야 저라뎃",
+   "source": {
+    "name": "어휘마스터",
+    "date": "2026-10-19",
+    "url": "https://word.or.kr/802"
+   }
+  },
+  {
+   "id": "louder",
+   "category": "language",
+   "motif": "tower",
+   "color": "#e4daf4",
+   "title": {
+    "en": "라우럴 · Louder!",
+    "ja": "라우럴・Louder!",
+    "ko": "라우럴"
+   },
+   "subtitle": {
+    "en": "Jisoo’s call to the crowd",
+    "ja": "ジスのステージの一言",
+    "ko": "지수가 무대에서 외친 한마디"
+   },
+   "body": {
+    "en": "Fans wrote Jisoo’s stage call “Louder!” as 라우럴, echoing the sound.",
+    "ja": "ジスが観客に呼びかけた「Louder!」の響きを「라우럴」と書いてまねするミーム。",
+    "ko": "지수가 관객에게 “Louder!”라고 외친 소리를 ‘라우럴’로 받아 적고 따라 하는 밈이에요."
+   },
+   "tryIt": {
+    "en": "When a friend sings the chorus quietly, echo “라우럴!”",
+    "ja": "友だちのサビが小声なら「라우럴!」とひと言。",
+    "ko": "친구가 후렴을 작게 부를 때 장난스럽게 “라우럴!” 해 보세요."
+   },
+   "search": "지수 라우럴 비서진",
+   "source": {
+    "name": "헤럴드뮤즈",
+    "date": "2026-11-23",
+    "url": "https://www.heraldmuse.com/article/10946441"
    }
   }
  ]
