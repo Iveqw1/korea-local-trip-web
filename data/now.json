@@ -113,6 +113,12 @@
    }
   },
   {
+   "photo": "budapest-meringue-roll",
+   "photoNote": {
+    "en": "Swedish meringue roll",
+    "ja": "スウェーデンのメレンゲロール",
+    "ko": "스웨덴식 머랭롤 참고 사진"
+   },
    "id": "meringue-roll",
    "category": "food",
    "color": "#f3e3d3",
@@ -145,12 +151,6 @@
    }
   },
   {
-   "photo": "yogurt-mochi",
-   "photoNote": {
-    "en": "AI-generated image",
-    "ja": "AI生成画像",
-    "ko": "AI 생성 이미지"
-   },
    "id": "fruit-mochi",
    "category": "food",
    "color": "#f8dcd6",
