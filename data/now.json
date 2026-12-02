@@ -151,6 +151,12 @@
    }
   },
   {
+   "photo": "strawberry-daifuku",
+   "photoNote": {
+    "en": "Strawberry daifuku · illustrative photo",
+    "ja": "いちご大福の参考写真",
+    "ko": "딸기 찹쌀떡 참고 사진"
+   },
    "id": "fruit-mochi",
    "category": "food",
    "color": "#f8dcd6",
