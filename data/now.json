@@ -151,11 +151,11 @@
    }
   },
   {
-   "photo": "strawberry-daifuku",
+   "photo": "yogurt-mochi",
    "photoNote": {
-    "en": "Strawberry daifuku · illustrative photo",
-    "ja": "いちご大福の参考写真",
-    "ko": "딸기 찹쌀떡 참고 사진"
+    "en": "AI-generated illustration",
+    "ja": "AI生成の参考画像",
+    "ko": "AI 생성 참고 이미지"
    },
    "id": "fruit-mochi",
    "category": "food",
