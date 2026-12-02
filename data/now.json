@@ -2,6 +2,11 @@
  "checkedOn": "2026-12-03",
  "trends": [
   {
+   "say": {
+    "en": "Say it: che-po-ha-gess-eo",
+    "ja": "読み方：チェポハゲッソ",
+    "ko": "체포하겠어"
+   },
    "id": "under-arrest",
    "category": "reels",
    "color": "#f6d9e4",
@@ -39,6 +44,11 @@
    }
   },
   {
+   "say": {
+    "en": "Say it: el-eul ga-jyeo-ga",
+    "ja": "読み方：エルル カジョガ",
+    "ko": "L을 가져가"
+   },
    "id": "take-the-l",
    "category": "reels",
    "color": "#dbe4f7",
@@ -152,87 +162,130 @@
    }
   },
   {
-   "photo": "seoul-botanic",
+   "photo": "myeongdong-christmas",
    "photoNote": {
-    "en": "Seoul Botanic Park · location photo",
-    "ja": "ソウル植物園・会場参考写真",
-    "ko": "서울식물원 야외 · 장소 참고 사진"
+    "en": "Myeongdong at Christmas · place photo from an earlier year",
+    "ja": "クリスマスの明洞・過去の年の場所写真",
+    "ko": "크리스마스의 명동 · 예전 해 장소 사진"
    },
-   "id": "garden",
-   "category": "culture",
-   "motif": "wave",
-   "color": "#dce8ce",
-   "title": {
-    "en": "A winter garden in Seoul",
-    "ja": "ソウルの冬の植物園",
-    "ko": "서울식물원 겨울 나들이"
-   },
-   "subtitle": {
-    "en": "Dec 3–13 · Seoul Botanic Park",
-    "ja": "12月3～13日・ソウル植物園",
-    "ko": "12월 3~13일 · 서울식물원"
-   },
-   "body": {
-    "en": "Explore the winter festival at the Plant Culture Center.",
-    "ja": "植物文化センターで冬のフェスティバルを楽しめます。",
-    "ko": "서울식물원 식물문화센터에서 겨울축제 ‘헤세의 정원: 봄을 그리며’가 열려요."
-   },
-   "tryIt": {
-    "en": "Search 서울식물원 식물문화센터 on your map.",
-    "ja": "地図で「서울식물원 식물문화센터」を検索。",
-    "ko": "지도에서 ‘서울식물원 식물문화센터’를 찾아보세요."
-   },
-   "search": "서울식물원 헤세의 정원",
-   "source": {
-    "name": "서울시 펀서울",
-    "date": "2026-12-03",
-    "url": "https://festival.seoul.go.kr/festival/main/festivalMain.do"
-   }
-  },
-  {
-   "photo": "gapyeong",
-   "photoNote": {
-    "en": "Garden of Morning Calm · location photo",
-    "ja": "アチムゴヨ樹木園・会場参考写真",
-    "ko": "아침고요수목원 · 장소 참고 사진"
-   },
-   "id": "gapyeong-lights",
+   "id": "myeongdong-christmas",
    "category": "culture",
    "motif": "tower",
-   "color": "#f5ddca",
+   "color": "#f3dcd6",
    "title": {
-    "en": "An evening garden walk in Gapyeong",
-    "ja": "加平で夜の庭園散歩",
-    "ko": "가평 오색별빛정원전"
+    "en": "Christmas lights in Myeongdong",
+    "ja": "明洞のクリスマスイルミネーション",
+    "ko": "명동 크리스마스 거리"
    },
    "subtitle": {
-    "en": "Gapyeong · opens Dec 4",
-    "ja": "加平・12月4日開幕",
-    "ko": "경기 가평 · 12월 4일 개막 예정"
+    "en": "Shinsegae façade video · to Jan 31",
+    "ja": "新世界本店の外壁映像・1月31日まで",
+    "ko": "신세계 본점 외벽 영상 · 1월 31일까지"
    },
    "body": {
-    "en": "The Garden of Morning Calm lights up its outdoor gardens for winter, December 4, 2026 to March 14, 2027.",
-    "ja": "アチムゴヨ樹木園の庭が冬の光に包まれます。2026年12月4日から2027年3月14日まで。",
-    "ko": "아침고요수목원에서 겨울밤 야외 정원을 조명으로 물들여요. 2026년 12월 4일부터 2027년 3월 14일까지 열릴 예정이에요."
+    "en": "The whole front of the Shinsegae main store turns into a Christmas video screen every evening from 5 p.m. to midnight, November 6 to January 31. One showing runs about 3 minutes 40 seconds, it is free and outdoors, and Myeongdong’s streets fill up around it.",
+    "ja": "新世界百貨店本店の外壁全体が、11月6日から1月31日まで毎日17時から24時までクリスマス映像のスクリーンになります。1回約3分40秒、無料の屋外上映で、周りの明洞の通りは人であふれます。",
+    "ko": "신세계백화점 본점 외벽 전체가 11월 6일부터 1월 31일까지 매일 17시부터 24시까지 크리스마스 영상 화면이 돼요. 한 번에 약 3분 40초, 무료 야외 상영이고 주변 명동 거리가 사람들로 붐벼요."
    },
    "tryIt": {
-    "en": "Visit near dusk to see the garden before and after the lights come on.",
-    "ja": "夕暮れ前に着いて、点灯前後の庭を見比べてみて。",
-    "ko": "해 질 무렵 도착해 같은 정원에서 점등 전후 사진을 한 장씩 찍어 보세요."
+    "en": "Wait across the street from the store and film the moment the video changes. Weekend evenings are packed.",
+    "ja": "向かいの道から映像が切り替わる瞬間を撮ってみて。週末の夜は大混雑です。",
+    "ko": "백화점 맞은편 길에서 영상이 바뀌는 순간을 찍어 보세요. 주말 저녁은 아주 붐벼요."
    },
-   "search": "가평 아침고요수목원 오색별빛정원전",
+   "search": "신세계스퀘어 크리스마스",
    "source": {
-    "name": "켄싱턴리조트 가평",
-    "date": "2026-12-03",
-    "url": "https://www.kensington.co.kr/rcp/promotion/package_view?seq=H1795098097"
+    "name": "양손육아 (Korean)",
+    "date": "2026-12-02",
+    "url": "https://seoulwithkids.com/experience/seoul-popup-stores-december/"
    }
   },
   {
-   "photo": "gg-controller",
+   "photo": "christmas-market",
    "photoNote": {
-    "en": "Holding a controller · example",
-    "ja": "コントローラーを握る手・使用場面の例",
-    "ko": "게임하는 순간 · 상황 예시"
+    "en": "Christmas decorations in Seoul · mood photo",
+    "ja": "ソウルのクリスマス飾り・雰囲気写真",
+    "ko": "서울의 크리스마스 장식 · 분위기 사진"
+   },
+   "id": "christmas-markets",
+   "category": "culture",
+   "motif": "bread",
+   "color": "#e3ecd5",
+   "title": {
+    "en": "Christmas markets: Jamsil and The Hyundai",
+    "ja": "クリスマスマーケット：蚕室とザ・現代",
+    "ko": "크리스마스 마켓: 잠실·더현대"
+   },
+   "subtitle": {
+    "en": "Booking recommended · to Jan 3",
+    "ja": "事前予約がおすすめ・1月3日まで",
+    "ko": "사전 예약 추천 · 1월 3일까지"
+   },
+   "body": {
+    "en": "Lotte Town’s market fills the lawn at Lotte World Tower in Jamsil (Nov 19–Jan 3, 11:30–22:00; free entry with online booking or on-site waiting, fast pass ₩15,000). The Hyundai Seoul in Yeouido turns its 5th floor into a New York-style Christmas village (to Dec 31; free, booked in the Hyundai Hi app; closed Dec 18).",
+    "ja": "蚕室ロッテワールドタワーの芝生広場にロッテタウンのマーケット（11月19日～1月3日、11:30～22:00。オンライン予約か現地待ちで入場無料、ファストパス15,000ウォン）。汝矣島のザ・現代ソウルは5階がニューヨーク風のクリスマス村に（12月31日まで。無料、「더현대Hi」アプリで予約。12月18日休み）。",
+    "ko": "잠실 롯데월드타워 월드파크 잔디광장에 롯데타운 크리스마스 마켓이 열려요(11월 19일~1월 3일, 11:30~22:00, 온라인 예약이나 현장 대기로 일반 입장 무료, 패스트패스 15,000원). 여의도 더현대 서울은 5층을 뉴욕풍 크리스마스 빌리지로 꾸몄어요(12월 31일까지, 무료, 더현대Hi 앱 예약, 12월 18일 휴무)."
+   },
+   "tryIt": {
+    "en": "Book a slot before you go; weekend walk-in lines can close early.",
+    "ja": "行く前に予約を。週末の当日待ちは早めに締め切られることも。",
+    "ko": "가기 전에 예약하세요. 주말 현장 대기는 일찍 마감될 수 있어요."
+   },
+   "search": "롯데타운 크리스마스 마켓 더현대 크리스마스 빌리지",
+   "source": {
+    "name": "양손육아 (Korean)",
+    "date": "2026-12-02",
+    "url": "https://seoulwithkids.com/experience/seoul-popup-stores-december/"
+   }
+  },
+  {
+   "photo": "seongsu-street",
+   "photoNote": {
+    "en": "Seongsu-dong street · place photo",
+    "ja": "聖水洞の通り・場所写真",
+    "ko": "성수동 거리 · 장소 사진"
+   },
+   "id": "seongsu-popups",
+   "category": "culture",
+   "motif": "wave",
+   "color": "#dfe3f3",
+   "title": {
+    "en": "Pop-up hopping in Seongsu",
+    "ja": "聖水でポップアップめぐり",
+    "ko": "성수 팝업 투어"
+   },
+   "subtitle": {
+    "en": "Seongsu-dong · holiday market Dec 23–24",
+    "ja": "聖水洞・ホリデーマーケット12月23～24日",
+    "ko": "성수동 · 연말 마켓 12월 23~24일"
+   },
+   "body": {
+    "en": "Old factories around Yeonmujang-gil are full of brand pop-ups and cafés. On December 23–24 (10:00–21:00) the Seoul Glow Society Christmas Holiday Market fills S Factory Building D with beauty and fashion brands.",
+    "ja": "延武場キル周辺の古い工場にブランドのポップアップやカフェが集まっています。12月23～24日（10:00～21:00）は、Sファクトリー D棟で「Seoul Glow Society」クリスマスマーケットが開かれ、ビューティー・ファッションブランドが並びます。",
+    "ko": "연무장길 주변 옛 공장 건물에 브랜드 팝업과 카페가 모여 있어요. 12월 23~24일(10:00~21:00)에는 성수 에스팩토리 D동에서 뷰티·패션 브랜드가 모이는 ‘서울 글로우 소사이어티’ 크리스마스 마켓이 열려요."
+   },
+   "tryIt": {
+    "en": "Get off at Seongsu Station (Line 2), walk Yeonmujang-gil and pick the pop-ups with the shortest lines.",
+    "ja": "2号線聖水駅で降りて延武場キルを歩き、列の短いポップアップから入ってみて。",
+    "ko": "2호선 성수역에서 내려 연무장길을 걸으며 줄이 짧은 팝업부터 들어가 보세요."
+   },
+   "search": "성수 팝업 연무장길",
+   "source": {
+    "name": "POPGA",
+    "date": "2026-12-03",
+    "url": "https://popga.co.kr/en/popup/19747"
+   }
+  },
+  {
+   "photo": "pc-bang",
+   "photoNote": {
+    "en": "A Seoul PC bang (gaming café) · scene example",
+    "ja": "ソウルのPCバン（ゲームカフェ）・使用場面の例",
+    "ko": "서울의 PC방 · 상황 예시"
+   },
+   "say": {
+    "en": "Say it: jwe-jwe-i-ya",
+    "ja": "読み方：ジュエジュエイヤ",
+    "ko": "줴줴이야"
    },
    "id": "gg",
    "category": "language",
@@ -266,11 +319,16 @@
    }
   },
   {
-   "photo": "waiting-line",
+   "photo": "hangang-sunset",
    "photoNote": {
-    "en": "Waiting in line · example",
-    "ja": "順番待ち・使用場面の例",
-    "ko": "길게 줄 서는 순간 · 상황 예시"
+    "en": "Sunset over the Han River · scene example",
+    "ja": "漢江の夕焼け・使用場面の例",
+    "ko": "한강 노을 · 상황 예시"
+   },
+   "say": {
+    "en": "Say it: na wae i sun-ga-ni yeong-won-hal kkeot gat-ji? · Reply: yeong-won-hal kkeon-ga bo-da",
+    "ja": "読み方：ナ ウェ イ スンガニ ヨンウォナル コッ カッチ？・返し：ヨンウォナル コンガ ボダ",
+    "ko": "나 왜 이 순간이 영원할 것 같지? · 영원할 건가 보다"
    },
    "id": "forever",
    "category": "language",
