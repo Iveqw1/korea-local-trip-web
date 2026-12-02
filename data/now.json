@@ -152,6 +152,12 @@
    }
   },
   {
+   "photo": "seoul-botanic",
+   "photoNote": {
+    "en": "Seoul Botanic Park · location photo",
+    "ja": "ソウル植物園・会場参考写真",
+    "ko": "서울식물원 야외 · 장소 참고 사진"
+   },
    "id": "garden",
    "category": "culture",
    "motif": "wave",
@@ -184,6 +190,12 @@
    }
   },
   {
+   "photo": "gapyeong",
+   "photoNote": {
+    "en": "Garden of Morning Calm · location photo",
+    "ja": "アチムゴヨ樹木園・会場参考写真",
+    "ko": "아침고요수목원 · 장소 참고 사진"
+   },
    "id": "gapyeong-lights",
    "category": "culture",
    "motif": "tower",
@@ -216,6 +228,12 @@
    }
   },
   {
+   "photo": "gg-controller",
+   "photoNote": {
+    "en": "Holding a controller · example",
+    "ja": "コントローラーを握る手・使用場面の例",
+    "ko": "게임하는 순간 · 상황 예시"
+   },
    "id": "gg",
    "category": "language",
    "motif": "wave",
@@ -248,6 +266,12 @@
    }
   },
   {
+   "photo": "waiting-line",
+   "photoNote": {
+    "en": "Waiting in line · example",
+    "ja": "順番待ち・使用場面の例",
+    "ko": "길게 줄 서는 순간 · 상황 예시"
+   },
    "id": "forever",
    "category": "language",
    "color": "#dce8ce",
