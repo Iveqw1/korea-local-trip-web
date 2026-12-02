@@ -162,6 +162,196 @@
    }
   },
   {
+   "photo": "haeundae-gunamro",
+   "photoNote": {
+    "en": "Gunam-ro, Haeundae · place photo",
+    "ja": "海雲台・九南路・場所写真",
+    "ko": "해운대 구남로 · 장소 사진"
+   },
+   "id": "haeundae-lights",
+   "category": "culture",
+   "motif": "wave",
+   "color": "#d9e6f4",
+   "title": {
+    "en": "Haeundae Light Festival, Busan",
+    "ja": "釜山・海雲台光祭り",
+    "ko": "부산 해운대 빛축제"
+   },
+   "subtitle": {
+    "en": "Busan · to Jan 10 · free",
+    "ja": "釜山・1月10日まで・無料",
+    "ko": "부산 · 1월 10일까지 · 무료"
+   },
+   "body": {
+    "en": "Gunam-ro street and Haeundae Beach light up under the theme “Deep Dive Haeundae”, every evening 18:00–23:00 from November 28 to January 10. Free to walk through.",
+    "ja": "九南路と海雲台海水浴場が「DEEP DIVE HAEUNDAE」をテーマに光で彩られます。11月28日～1月10日、毎日18:00～23:00。無料で歩いて見られます。",
+    "ko": "해운대 구남로와 해운대해수욕장 일대가 ‘DEEP DIVE HAEUNDAE’를 주제로 빛으로 꾸며져요. 11월 28일부터 1월 10일까지 매일 18:00~23:00, 무료예요."
+   },
+   "tryIt": {
+    "en": "Get off at Haeundae Station (Line 2), walk Gunam-ro to the beach, then warm up with eomuk (fish cake) on the way back.",
+    "ja": "地下鉄2号線海雲台駅から九南路を歩いて海へ。帰りはおでんで温まって。",
+    "ko": "2호선 해운대역에서 내려 구남로를 따라 바다까지 걸어가고, 돌아오는 길에 어묵으로 몸을 녹여 보세요."
+   },
+   "search": "해운대 빛축제",
+   "source": {
+    "name": "대한민국 구석구석",
+    "date": "2026-12-03",
+    "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f"
+   }
+  },
+  {
+   "photo": "gwangbok-tree",
+   "photoNote": {
+    "en": "Gwangbok-ro tree festival · photo from an earlier year",
+    "ja": "光復路ツリー祭り・過去の年の写真",
+    "ko": "광복로 트리축제 · 예전 해 사진"
+   },
+   "id": "gwangbok-tree",
+   "category": "culture",
+   "motif": "tower",
+   "color": "#f3dcd6",
+   "title": {
+    "en": "Gwangbok-ro Christmas tree street, Busan",
+    "ja": "釜山・光復路のツリー通り",
+    "ko": "부산 광복로 겨울빛 트리축제"
+   },
+   "subtitle": {
+    "en": "Busan · from Dec 4 · free",
+    "ja": "釜山・12月4日から・無料",
+    "ko": "부산 · 12월 4일부터 · 무료"
+   },
+   "body": {
+    "en": "Busan’s old downtown in Jung-gu fills Gwangbok-ro with a giant tree and lights for 59 days, December 4 to January 31, 17:30–22:30, with street concerts and lights up on the hillside Sanbok Road too. Christmas crafts run December 25–26.",
+    "ja": "釜山の旧市街・中区の光復路に大きなツリーと光の通りが登場。12月4日～1月31日の59日間、17:30～22:30。路上ライブがあり、山腹道路も光で飾られます。12月25～26日はクリスマス工作体験も。",
+    "ko": "부산 중구 광복로에 대형 트리와 빛의 거리가 59일 동안 열려요. 12월 4일부터 1월 31일까지 17:30~22:30, 거리 공연이 있고 산복도로도 빛으로 꾸며져요. 12월 25~26일에는 크리스마스 만들기 체험도 있어요."
+   },
+   "tryIt": {
+    "en": "Combine it with Nampo-dong street food and BIFF Square, a short walk away (Nampo Station, Line 1).",
+    "ja": "地下鉄1号線南浦駅すぐ。南浦洞の屋台やBIFF広場と一緒に回ってみて。",
+    "ko": "1호선 남포역에서 가까워요. 남포동 길거리 음식, BIFF 광장과 함께 둘러보세요."
+   },
+   "search": "광복로 트리축제",
+   "source": {
+    "name": "뉴스1",
+    "date": "2026-11-30",
+    "url": "https://www.news1.kr/local/busan-gyeongnam/6370968"
+   }
+  },
+  {
+   "photo": "jjimjilbang",
+   "photoNote": {
+    "en": "A jjimjilbang sign · example",
+    "ja": "チムジルバンの看板・例",
+    "ko": "찜질방 간판 · 예시"
+   },
+   "id": "jjimjilbang",
+   "category": "culture",
+   "motif": "orange",
+   "color": "#f5e2c8",
+   "title": {
+    "en": "Jjimjilbang: the Korean sauna night",
+    "ja": "チムジルバンで温まる夜",
+    "ko": "찜질방에서 몸 녹이기"
+   },
+   "subtitle": {
+    "en": "In almost every city · often open 24 hours",
+    "ja": "どの街にも・24時間営業も多い",
+    "ko": "어느 도시에나 · 24시간 영업도 많아요"
+   },
+   "body": {
+    "en": "A jjimjilbang is a bathhouse plus heated common rooms where you get a T-shirt and shorts, rest on warm floors and stay as long as you like. Locals go with friends and family, especially in winter. Many open 24 hours and some travellers use them as a cheap overnight stop.",
+    "ja": "チムジルバンは銭湯と温かい休憩室がセットの施設。館内着を着て、温かい床でのんびり過ごします。冬は友だちや家族と行くのが定番。24時間営業の店も多く、安く一晩過ごす旅行者もいます。",
+    "ko": "찜질방은 목욕탕과 뜨끈한 휴게 공간이 함께 있는 곳이에요. 찜질복을 입고 따뜻한 바닥에서 쉬다 가요. 겨울엔 친구·가족과 많이 가고, 24시간 하는 곳이 많아서 하룻밤 묵어 가는 여행자도 있어요."
+   },
+   "tryIt": {
+    "en": "Order sikhye (sweet rice drink) and baked eggs, then do the towel “lamb head” fold.",
+    "ja": "シッケ（甘い米の飲み物）と焼き卵を頼んで、タオルで「羊頭巻き」をしてみて。",
+    "ko": "식혜와 맥반석 계란을 시키고, 수건으로 양머리를 만들어 보세요."
+   },
+   "search": "찜질방 꿀팁",
+   "source": {
+    "name": "위키백과",
+    "date": "2026-12-03",
+    "url": "https://ko.wikipedia.org/wiki/찜질방"
+   }
+  },
+  {
+   "photo": "pc-bang",
+   "photoNote": {
+    "en": "A PC bang (gaming café) · example",
+    "ja": "PCバン（ゲームカフェ）・例",
+    "ko": "PC방 · 예시"
+   },
+   "id": "pc-bang",
+   "category": "culture",
+   "motif": "squid",
+   "color": "#e2def3",
+   "title": {
+    "en": "PC bang: gaming café culture",
+    "ja": "PCバン：ゲームカフェ文化",
+    "ko": "PC방: 게임하고 밥까지"
+   },
+   "subtitle": {
+    "en": "Near every station · pay by the hour",
+    "ja": "駅の近くならどこでも・時間制",
+    "ko": "역 앞마다 · 시간제 요금"
+   },
+   "body": {
+    "en": "Rows of fast gaming PCs, comfy chairs and a full food menu delivered to your seat. You pay by the hour at a kiosk, and staying late with friends is part of the fun.",
+    "ja": "高性能のゲーミングPCが並び、椅子も快適。席まで料理を届けてくれるメニューもあります。キオスクで時間制で支払い、友だちと夜まで遊ぶのも定番。",
+    "ko": "고사양 게임용 PC와 편한 의자, 자리까지 갖다주는 음식 메뉴까지 있어요. 키오스크에서 시간 단위로 결제하고, 친구들과 늦게까지 노는 것도 재미예요."
+   },
+   "tryIt": {
+    "en": "Order ramyeon or tteokbokki to your seat and play one round with a local friend.",
+    "ja": "席からラーメンかトッポッキを頼んで、韓国の友だちと一戦してみて。",
+    "ko": "자리에서 라면이나 떡볶이를 시켜 놓고 친구와 한 판 해 보세요."
+   },
+   "search": "PC방 음식 먹방",
+   "source": {
+    "name": "위키백과",
+    "date": "2026-12-03",
+    "url": "https://ko.wikipedia.org/wiki/PC방"
+   }
+  },
+  {
+   "photo": "noraebang",
+   "photoNote": {
+    "en": "A noraebang remote · example",
+    "ja": "ノレバンのリモコン・例",
+    "ko": "노래방 리모컨 · 예시"
+   },
+   "id": "noraebang",
+   "category": "culture",
+   "motif": "bread",
+   "color": "#f6d9e4",
+   "title": {
+    "en": "Noraebang: coin karaoke rooms",
+    "ja": "ノレバン：コインカラオケ",
+    "ko": "코인노래방에서 한 곡"
+   },
+   "subtitle": {
+    "en": "Everywhere · pay by the song or by time",
+    "ja": "どこにでも・曲ごとか時間制",
+    "ko": "어디에나 · 곡당 또는 시간제"
+   },
+   "body": {
+    "en": "Private karaoke rooms are in every neighbourhood. Coin noraebang rooms are small booths for one or two people where you pay for a few songs at a time, so a quick song between plans is easy.",
+    "ja": "個室カラオケはどの街にもあります。コインノレバンは1～2人用の小さなブースで、数曲ずつ支払えるので、予定の合間に1曲だけでも気軽です。",
+    "ko": "노래방은 동네마다 있어요. 코인노래방은 한두 명이 들어가는 작은 방으로, 몇 곡씩 결제할 수 있어 일정 사이에 잠깐 한 곡 부르기 좋아요."
+   },
+   "tryIt": {
+    "en": "Search the song number of a K-pop hit you know, then press 시작 (start).",
+    "ja": "知っているK-POPの曲番号を検索して「시작（スタート）」を押してみて。",
+    "ko": "아는 K팝 곡 번호를 검색하고 ‘시작’ 버튼을 눌러 보세요."
+   },
+   "search": "코인노래방",
+   "source": {
+    "name": "위키백과",
+    "date": "2026-12-03",
+    "url": "https://ko.wikipedia.org/wiki/노래방"
+   }
+  },
+  {
    "photo": "myeongdong-christmas",
    "photoNote": {
     "en": "Myeongdong at Christmas · place photo from an earlier year",
@@ -200,87 +390,11 @@
    }
   },
   {
-   "photo": "christmas-market",
+   "photo": "gg-title",
    "photoNote": {
-    "en": "Christmas decorations in Seoul · mood photo",
-    "ja": "ソウルのクリスマス飾り・雰囲気写真",
-    "ko": "서울의 크리스마스 장식 · 분위기 사진"
-   },
-   "id": "christmas-markets",
-   "category": "culture",
-   "motif": "bread",
-   "color": "#e3ecd5",
-   "title": {
-    "en": "Christmas markets: Jamsil and The Hyundai",
-    "ja": "クリスマスマーケット：蚕室とザ・現代",
-    "ko": "크리스마스 마켓: 잠실·더현대"
-   },
-   "subtitle": {
-    "en": "Booking recommended · to Jan 3",
-    "ja": "事前予約がおすすめ・1月3日まで",
-    "ko": "사전 예약 추천 · 1월 3일까지"
-   },
-   "body": {
-    "en": "Lotte Town’s market fills the lawn at Lotte World Tower in Jamsil (Nov 19–Jan 3, 11:30–22:00; free entry with online booking or on-site waiting, fast pass ₩15,000). The Hyundai Seoul in Yeouido turns its 5th floor into a New York-style Christmas village (to Dec 31; free, booked in the Hyundai Hi app; closed Dec 18).",
-    "ja": "蚕室ロッテワールドタワーの芝生広場にロッテタウンのマーケット（11月19日～1月3日、11:30～22:00。オンライン予約か現地待ちで入場無料、ファストパス15,000ウォン）。汝矣島のザ・現代ソウルは5階がニューヨーク風のクリスマス村に（12月31日まで。無料、「더현대Hi」アプリで予約。12月18日休み）。",
-    "ko": "잠실 롯데월드타워 월드파크 잔디광장에 롯데타운 크리스마스 마켓이 열려요(11월 19일~1월 3일, 11:30~22:00, 온라인 예약이나 현장 대기로 일반 입장 무료, 패스트패스 15,000원). 여의도 더현대 서울은 5층을 뉴욕풍 크리스마스 빌리지로 꾸몄어요(12월 31일까지, 무료, 더현대Hi 앱 예약, 12월 18일 휴무)."
-   },
-   "tryIt": {
-    "en": "Book a slot before you go; weekend walk-in lines can close early.",
-    "ja": "行く前に予約を。週末の当日待ちは早めに締め切られることも。",
-    "ko": "가기 전에 예약하세요. 주말 현장 대기는 일찍 마감될 수 있어요."
-   },
-   "search": "롯데타운 크리스마스 마켓 더현대 크리스마스 빌리지",
-   "source": {
-    "name": "양손육아 (Korean)",
-    "date": "2026-12-02",
-    "url": "https://seoulwithkids.com/experience/seoul-popup-stores-december/"
-   }
-  },
-  {
-   "photo": "seongsu-street",
-   "photoNote": {
-    "en": "Seongsu-dong street · place photo",
-    "ja": "聖水洞の通り・場所写真",
-    "ko": "성수동 거리 · 장소 사진"
-   },
-   "id": "seongsu-popups",
-   "category": "culture",
-   "motif": "wave",
-   "color": "#dfe3f3",
-   "title": {
-    "en": "Pop-up hopping in Seongsu",
-    "ja": "聖水でポップアップめぐり",
-    "ko": "성수 팝업 투어"
-   },
-   "subtitle": {
-    "en": "Seongsu-dong · holiday market Dec 23–24",
-    "ja": "聖水洞・ホリデーマーケット12月23～24日",
-    "ko": "성수동 · 연말 마켓 12월 23~24일"
-   },
-   "body": {
-    "en": "Old factories around Yeonmujang-gil are full of brand pop-ups and cafés. On December 23–24 (10:00–21:00) the Seoul Glow Society Christmas Holiday Market fills S Factory Building D with beauty and fashion brands.",
-    "ja": "延武場キル周辺の古い工場にブランドのポップアップやカフェが集まっています。12月23～24日（10:00～21:00）は、Sファクトリー D棟で「Seoul Glow Society」クリスマスマーケットが開かれ、ビューティー・ファッションブランドが並びます。",
-    "ko": "연무장길 주변 옛 공장 건물에 브랜드 팝업과 카페가 모여 있어요. 12월 23~24일(10:00~21:00)에는 성수 에스팩토리 D동에서 뷰티·패션 브랜드가 모이는 ‘서울 글로우 소사이어티’ 크리스마스 마켓이 열려요."
-   },
-   "tryIt": {
-    "en": "Get off at Seongsu Station (Line 2), walk Yeonmujang-gil and pick the pop-ups with the shortest lines.",
-    "ja": "2号線聖水駅で降りて延武場キルを歩き、列の短いポップアップから入ってみて。",
-    "ko": "2호선 성수역에서 내려 연무장길을 걸으며 줄이 짧은 팝업부터 들어가 보세요."
-   },
-   "search": "성수 팝업 연무장길",
-   "source": {
-    "name": "POPGA",
-    "date": "2026-12-03",
-    "url": "https://popga.co.kr/en/popup/19747"
-   }
-  },
-  {
-   "photo": "pc-bang",
-   "photoNote": {
-    "en": "A Seoul PC bang (gaming café) · scene example",
-    "ja": "ソウルのPCバン（ゲームカフェ）・使用場面の例",
-    "ko": "서울의 PC방 · 상황 예시"
+    "en": "GG = good game · illustration",
+    "ja": "GG＝good game・イラスト",
+    "ko": "GG = good game · 일러스트"
    },
    "say": {
     "en": "Say it: jwe-jwe-i-ya",
